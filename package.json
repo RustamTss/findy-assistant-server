@@ -1,0 +1,14 @@
+{
+"name": "findy-assistant-server",
+"version": "1.0.0",
+"type": "module",
+"main": "server.js",
+"scripts": { "start": "node server.js" },
+"engines": { "node": ">=18" },
+"dependencies": {
+"express": "^4.18.3",
+"axios": "^1.7.2",
+"openai": "^4.55.0",
+"cors": "^2.8.5"
+}
+}
